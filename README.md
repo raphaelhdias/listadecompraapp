@@ -15,6 +15,4 @@ App de lista de compras que guarda as compras anteriores, o preço de cada item 
 | `projeto-android/` | Código-fonte do app Android (WebView) |
 | `projeto-android/build-apk.sh` | Gera o APK com o Android SDK, sem Gradle |
 
-A chave de assinatura (`lista-compras.keystore`) não fica no repositório. Guarde-a em lugar seguro: as atualizações do app precisam dela.
-
 Ilustrações: [Fluent Emoji](https://github.com/microsoft/fluentui-emoji) © Microsoft Corporation, licença MIT.
