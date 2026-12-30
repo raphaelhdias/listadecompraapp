@@ -1,0 +1,18 @@
+LISTA DE COMPRAS
+================
+
+ListaDeCompras.apk
+  Instale no celular Android (8.0 ou mais recente). Permita "instalar apps desconhecidos" quando pedir.
+  Os dados ficam guardados no próprio celular.
+
+web/index.html
+  O mesmo app em uma página. Abra no navegador do computador (os dados ficam naquele navegador).
+
+projeto-android/
+  Código-fonte do app Android.
+  - lista-compras.keystore (não incluída no repositório): chave de assinatura.
+    GUARDE ESTE ARQUIVO: atualizações futuras precisam da mesma chave para instalar por cima sem perder dados.
+  - build-apk.sh: gera o APK de novo (precisa do Android SDK e da senha da chave: ANDROID_SDK=/caminho KS_PASS=senha ./build-apk.sh).
+  - app/src/main/assets/index.html: a página que o app mostra.
+
+Ilustrações: Fluent Emoji (c) Microsoft Corporation, licença MIT (ver projeto-android/app/src/main/assets/LICENSE-fluent-emoji.txt).
